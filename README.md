@@ -11,6 +11,10 @@ This repository intentionally ships as a **demo-first MVP**. It does not require
 an OpenAI API key, database, authentication, file storage, email account, or
 external integration.
 
+## Live demo
+
+[Open AI Order Desk on Vercel](https://ai-order-desk-teal.vercel.app)
+
 ## What is included
 
 - B2B landing page with industry-specific positioning, commercial packages, and
@@ -136,6 +140,10 @@ The app is ready for a standard Next.js deployment:
 
 No database or storage service is required for the demo. All dashboard and task
 data is local demo data and resets between sessions.
+
+The current production project is `cls4/ai-order-desk`. Automatic deployments
+from GitHub require a GitHub Login Connection in the Vercel account; manual
+production deployments continue to work through the Vercel CLI.
 
 ## Current MVP boundaries
 
